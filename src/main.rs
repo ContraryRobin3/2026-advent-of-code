@@ -45,5 +45,9 @@ fn main() -> Result<()> {
 
     println!("{:?}", most_common);
 
+    let total = most_common[0] * most_common[1] * most_common[2];
+
+    println!("{}", total);
+
     Ok(())
 }
